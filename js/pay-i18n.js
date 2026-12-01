@@ -6,10 +6,10 @@
   var extra = {
     "zh-Hant": {
       "pay.meta.title": "付款 — Stayledger 租務記錄套件",
-      "pay.meta.description": "以轉數快（FPS）支付 HK$78，購買 Stayledger 租務記錄套件。",
+      "pay.meta.description": "以轉數快（FPS）支付 HK$48，購買 Stayledger 租務記錄套件。",
       "pay.back": "返回產品頁",
       "pay.title": "如何付款（轉數快 FPS）",
-      "pay.lead": "請以轉數快（FPS）支付 HK$78。",
+      "pay.lead": "請以轉數快（FPS）支付 HK$48。",
       "pay.amountLabel": "應付金額",
       "pay.payeeNameLabel": "收款姓名",
       "pay.fpsLabel": "FPS 識別碼",
@@ -25,10 +25,10 @@
     },
     "zh-Hans": {
       "pay.meta.title": "付款 — Stayledger 租务记录套件",
-      "pay.meta.description": "以转数快（FPS）支付 HK$78，购买 Stayledger 租务记录套件。",
+      "pay.meta.description": "以转数快（FPS）支付 HK$48，购买 Stayledger 租务记录套件。",
       "pay.back": "返回产品页",
       "pay.title": "如何付款（转数快 FPS）",
-      "pay.lead": "请以转数快（FPS）支付 HK$78。",
+      "pay.lead": "请以转数快（FPS）支付 HK$48。",
       "pay.amountLabel": "应付金额",
       "pay.payeeNameLabel": "收款姓名",
       "pay.fpsLabel": "FPS 识别码",
@@ -44,10 +44,10 @@
     },
     "en": {
       "pay.meta.title": "Payment — Stayledger Tenancy Record Kit",
-      "pay.meta.description": "Pay HK$78 by Faster Payment System (FPS) for the Stayledger Tenancy Record Kit.",
+      "pay.meta.description": "Pay HK$48 by Faster Payment System (FPS) for the Stayledger Tenancy Record Kit.",
       "pay.back": "Back to the product page",
       "pay.title": "How to pay (FPS)",
-      "pay.lead": "Please pay HK$78 by Faster Payment System (FPS).",
+      "pay.lead": "Please pay HK$48 by Faster Payment System (FPS).",
       "pay.amountLabel": "Amount due",
       "pay.payeeNameLabel": "Payee name",
       "pay.fpsLabel": "FPS identifier",
