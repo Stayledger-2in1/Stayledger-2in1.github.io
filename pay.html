@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="以轉數快（FPS）支付 HK$78，購買 Stayledger 租務記錄套件。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F6F3EC">
+  <meta name="color-scheme" content="light only">
+  <title>付款 — Stayledger 租務記錄套件</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-pay">
+  <a class="skip-link" href="#main" data-i18n="nav.skip">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" data-keep-lang="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="7.5" width="7.5" height="1.8" rx="0.9" fill="currentColor"/>
+            <rect x="5" y="11.1" width="13.5" height="1.8" rx="0.9" fill="currentColor"/>
+            <rect x="5" y="14.7" width="11" height="1.8" rx="0.9" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Stayledger</span>
+          <span class="brand-product" data-i18n="brand.product">租務記錄套件</span>
+        </span>
+      </a>
+
+      <div class="lang-switcher" role="group" data-i18n-aria="nav.lang" aria-label="選擇語言">
+        <button type="button" data-lang="zh-Hant" aria-pressed="true">繁體中文</button>
+        <button type="button" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <p class="noscript-note" lang="zh-Hant">本頁預設顯示繁體中文。若要切換簡體中文或英文，請啟用瀏覽器的 JavaScript。</p>
+  </noscript>
+
+  <main id="main" class="pay-main">
+    <div class="wrap">
+      <a class="back-link" href="index.html" data-keep-lang="index.html" data-i18n="pay.back">返回產品頁</a>
+
+      <article class="pay-card">
+        <h1 data-i18n="pay.title">如何付款（轉數快 FPS）</h1>
+        <p class="pay-lead" data-i18n="pay.lead">請以轉數快（FPS）支付 HK$78。</p>
+
+        <div class="pay-amount-box">
+          <span class="label" data-i18n="pay.amountLabel">應付金額</span>
+          <span class="pay-amount" data-i18n="price.amount">HK$78</span>
+        </div>
+
+        <ul class="pay-details">
+          <li class="pay-detail">
+            <span class="label" data-i18n="pay.payeeNameLabel">收款姓名</span>
+            <div class="pay-detail-row">
+              <span class="value payee-name" id="payee-name">Lxxxx Hxx Tx, Jxxxxx</span>
+              <button type="button" class="copy-btn" data-copy="#payee-name" data-i18n="pay.copy" data-i18n-aria="pay.copyName" aria-label="複製收款姓名">複製</button>
+            </div>
+          </li>
+          <li class="pay-detail">
+            <span class="label" data-i18n="pay.fpsLabel">FPS 識別碼</span>
+            <div class="pay-detail-row">
+              <span class="value fps-id" id="fps-id">135053858</span>
+              <button type="button" class="copy-btn" data-copy="#fps-id" data-i18n="pay.copy" data-i18n-aria="pay.copyFps" aria-label="複製 FPS 識別碼">複製</button>
+            </div>
+          </li>
+        </ul>
+
+        <p data-i18n="pay.remarkLead">付款時請在轉數快備註或隨後電郵中留下：</p>
+        <ol class="step-list">
+          <li data-i18n="pay.remark1">你的電郵地址（用作接收檔案）</li>
+          <li data-i18n="pay.remark2">簡單註明「Stayledger 租務記錄套件」</li>
+        </ol>
+        <p class="buy-caution" data-i18n="pay.caution">請只使用本頁顯示的收款資料。請勿把完整帳戶或識別碼寫進租務記錄檔案內。</p>
+        <p class="pay-after" data-i18n="pay.after">核對已收到付款後，會把 Excel 及 PDF 檔案傳送到你留下的電郵地址。請同時檢查垃圾郵件資料夾。</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="brand-name-plain" data-i18n="footer.product">Stayledger　租務記錄套件</p>
+      <p data-i18n="footer.disclaimer">只供記錄用途，並非法律意見。</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/pay-i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pay.js"></script>
+</body>
+</html>
