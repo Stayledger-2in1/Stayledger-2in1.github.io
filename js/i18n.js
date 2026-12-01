@@ -84,6 +84,8 @@
     "legal.p4": "有關印花稅、租務權益、終止租約、維修責任及其他法律規定，請自行查閱香港政府官方資料（例如稅務局及相關部門網站），並在有需要時諮詢合資格的法律專業人士。",
     "footer.product": "Stayledger　租務記錄套件",
     "footer.disclaimer": "只供記錄用途，並非法律意見。",
+    "footer.contact": "聯絡我們",
+    "footer.email": "電郵",
 
     "cta.note": "數碼檔案，電郵交收",
     "cta.button": "前往付款",
@@ -176,6 +178,8 @@
     "legal.p4": "有关印花税、租务权益、终止租约、维修责任及其他法律规定，请自行查阅香港政府官方资料（例如税务局及相关部门网站），并在有需要时咨询合资格的法律专业人士。",
     "footer.product": "Stayledger　租务记录套件",
     "footer.disclaimer": "只供记录用途，并非法律意见。",
+    "footer.contact": "联系我们",
+    "footer.email": "电邮",
 
     "cta.note": "数字文件，电邮交收",
     "cta.button": "前往付款",
@@ -268,6 +272,8 @@
     "legal.p4": "For stamp duty, tenancy rights, ending a tenancy, repair obligations and other legal requirements, please consult official Hong Kong government sources (for example the Inland Revenue Department and other relevant department websites), and seek advice from a qualified legal professional where needed.",
     "footer.product": "Stayledger  Tenancy Record Kit",
     "footer.disclaimer": "For record-keeping only. Not legal advice.",
+    "footer.contact": "Contact us",
+    "footer.email": "Email",
 
     "cta.note": "Digital files, delivered by email",
     "cta.button": "Go to payment",

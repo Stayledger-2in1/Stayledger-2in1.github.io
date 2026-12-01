@@ -1020,6 +1020,35 @@ section[id],
   font-size: 0.85rem;
 }
 
+.site-footer p[data-i18n="footer.disclaimer"] {
+  margin-bottom: 0;
+}
+
+.footer-contact {
+  margin-top: 0.95rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.footer-contact h2 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.35rem;
+}
+
+.footer-email {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.7rem;
+  margin: 0;
+}
+
+.footer-email-label {
+  color: var(--ink);
+  font-weight: 700;
+}
+
 @media (min-width: 900px) {
   .site-footer { padding: 2.1rem 0 2.3rem; }
 }
