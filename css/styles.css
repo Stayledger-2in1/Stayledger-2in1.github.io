@@ -1044,6 +1044,10 @@ section[id],
   margin: 0;
 }
 
+.footer-email + .footer-email {
+  margin-top: 0.25rem;
+}
+
 .footer-email-label {
   color: var(--ink);
   font-weight: 700;
