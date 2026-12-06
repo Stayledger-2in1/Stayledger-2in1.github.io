@@ -85,6 +85,7 @@
     "footer.product": "Stayledger　租務記錄套件",
     "footer.disclaimer": "只供記錄用途，並非法律意見。",
     "footer.contact": "聯絡我們",
+    "footer.whatsapp": "WhatsApp",
     "footer.email": "電郵",
 
     "cta.note": "數碼檔案，電郵交收",
@@ -179,6 +180,7 @@
     "footer.product": "Stayledger　租务记录套件",
     "footer.disclaimer": "只供记录用途，并非法律意见。",
     "footer.contact": "联系我们",
+    "footer.whatsapp": "WhatsApp",
     "footer.email": "电邮",
 
     "cta.note": "数字文件，电邮交收",
@@ -273,6 +275,7 @@
     "footer.product": "Stayledger  Tenancy Record Kit",
     "footer.disclaimer": "For record-keeping only. Not legal advice.",
     "footer.contact": "Contact us",
+    "footer.whatsapp": "WhatsApp",
     "footer.email": "Email",
 
     "cta.note": "Digital files, delivered by email",
