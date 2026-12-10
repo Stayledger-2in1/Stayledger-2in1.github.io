@@ -1353,6 +1353,13 @@ body.page-pay {
   letter-spacing: 0.01em;
 }
 
+.payee-note {
+  margin: 0.55rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
 .pay-detail .value.fps-id {
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
