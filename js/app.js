@@ -72,7 +72,7 @@
       el.setAttribute("title", t(el.getAttribute("data-i18n-title")));
     });
 
-    document.querySelectorAll("[data-lang]").forEach(function (btn) {
+    document.querySelectorAll(".lang-switcher [data-lang]").forEach(function (btn) {
       var on = btn.getAttribute("data-lang") === lang;
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
@@ -80,6 +80,9 @@
     refreshLightboxCaption();
     syncLangLinks();
     if (!options || options.persist !== false) persistLang(lang);
+    try {
+      document.dispatchEvent(new CustomEvent("stayledger:lang", { detail: { lang: lang } }));
+    } catch (e) {}
   }
 
   function withLang(href) {
@@ -103,7 +106,7 @@
   }
 
   function bindLanguageSwitcher() {
-    document.querySelectorAll("[data-lang]").forEach(function (btn) {
+    document.querySelectorAll(".lang-switcher [data-lang]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         applyLang(btn.getAttribute("data-lang"));
       });
