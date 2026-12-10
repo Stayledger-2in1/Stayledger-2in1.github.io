@@ -3,11 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="以轉數快（FPS）支付 HK$48，購買 Stayledger 租務記錄套件。">
+  <meta name="description" content="以轉數快（FPS）付款。未選擇產品時為租務記錄套件 HK$48。點交清單 HK$32，兩件套 HK$68。">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#F6F3EC">
   <meta name="color-scheme" content="light only">
   <title>付款 — Stayledger 租務記錄套件</title>
+  <script>
+    (function () {
+      try {
+        var id = new URLSearchParams(window.location.search).get("product");
+        if (id === "s1" || id === "bundle" || id === "kit") {
+          document.documentElement.setAttribute("data-product", id);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -28,7 +38,7 @@
         </span>
         <span class="brand-text">
           <span class="brand-name">Stayledger</span>
-          <span class="brand-product" data-i18n="brand.product">租務記錄套件</span>
+          <span class="brand-product" data-i18n="brand.product">租務記錄</span>
         </span>
       </a>
 
@@ -41,7 +51,7 @@
   </header>
 
   <noscript>
-    <p class="noscript-note" lang="zh-Hant">本頁預設顯示繁體中文。若要切換簡體中文或英文，請啟用瀏覽器的 JavaScript。</p>
+    <p class="noscript-note" lang="zh-Hant">本頁預設顯示繁體中文。若要切換簡體中文或英文，請啟用瀏覽器的 JavaScript。未選擇產品時，請付 HK$48 購買租務記錄套件。購買點交清單請付 HK$32，並在備註寫「S1 點交清單」；購買兩件套請付 HK$68，並寫「兩件套」。</p>
   </noscript>
 
   <main id="main" class="pay-main">
@@ -50,11 +60,71 @@
 
       <article class="pay-card">
         <h1 data-i18n="pay.title">如何付款（轉數快 FPS）</h1>
-        <p class="pay-lead" data-i18n="pay.lead">請以轉數快（FPS）支付 HK$48。</p>
 
-        <div class="pay-amount-box">
-          <span class="label" data-i18n="pay.amountLabel">應付金額</span>
-          <span class="pay-amount" data-i18n="price.amount">HK$48</span>
+        <fieldset class="pay-choose">
+          <legend data-i18n="pay.choose">選擇產品</legend>
+          <div class="pay-options" role="presentation">
+            <label class="pay-option">
+              <input type="radio" name="product" value="kit" checked>
+              <span class="pay-option-text">
+                <span class="pay-option-name" data-i18n="offer.kit.name">Stayledger 租務記錄套件</span>
+                <span class="pay-option-flag" data-i18n="offer.kit.short">睇樓、租金、維修及搬入搬出</span>
+              </span>
+              <span class="pay-option-price" data-i18n="offer.kit.price">HK$48</span>
+            </label>
+            <label class="pay-option">
+              <input type="radio" name="product" value="s1">
+              <span class="pay-option-text">
+                <span class="pay-option-name" data-i18n="offer.s1.name">入住／退租點交清單＋相片記錄表</span>
+                <span class="pay-option-flag" data-i18n="offer.s1.short">點交、相片記錄、鎖匙及按金對照</span>
+              </span>
+              <span class="pay-option-price" data-i18n="offer.s1.price">HK$32</span>
+            </label>
+            <label class="pay-option">
+              <input type="radio" name="product" value="bundle">
+              <span class="pay-option-text">
+                <span class="pay-option-name" data-i18n="offer.bundle.name">兩件套</span>
+                <span class="pay-option-flag" data-i18n="offer.bundle.short">套件＋點交清單，分開買 HK$80</span>
+              </span>
+              <span class="pay-option-price" data-i18n="offer.bundle.price">HK$68</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="pay-summaries" aria-live="polite">
+          <div class="pay-summary" data-for="kit">
+            <p class="pay-lead" data-i18n="pay.lead.kit">請以轉數快（FPS）支付 HK$48，購買 Stayledger 租務記錄套件。</p>
+            <p class="pay-selected">
+              <span class="label" data-i18n="pay.selectedLabel">所選產品</span>
+              <strong data-i18n="offer.kit.name">Stayledger 租務記錄套件</strong>
+            </p>
+            <div class="pay-amount-box">
+              <span class="label" data-i18n="pay.amountLabel">應付金額</span>
+              <span class="pay-amount" data-i18n="offer.kit.price">HK$48</span>
+            </div>
+          </div>
+          <div class="pay-summary" data-for="s1">
+            <p class="pay-lead" data-i18n="pay.lead.s1">請以轉數快（FPS）支付 HK$32，購買 Stayledger 入住／退租點交清單＋相片記錄表。</p>
+            <p class="pay-selected">
+              <span class="label" data-i18n="pay.selectedLabel">所選產品</span>
+              <strong data-i18n="offer.s1.name">入住／退租點交清單＋相片記錄表</strong>
+            </p>
+            <div class="pay-amount-box">
+              <span class="label" data-i18n="pay.amountLabel">應付金額</span>
+              <span class="pay-amount" data-i18n="offer.s1.price">HK$32</span>
+            </div>
+          </div>
+          <div class="pay-summary" data-for="bundle">
+            <p class="pay-lead" data-i18n="pay.lead.bundle">請以轉數快（FPS）支付 HK$68，購買兩件套（租務記錄套件＋點交清單）。分開買為 HK$80。</p>
+            <p class="pay-selected">
+              <span class="label" data-i18n="pay.selectedLabel">所選產品</span>
+              <strong data-i18n="offer.bundle.name">兩件套</strong>
+            </p>
+            <div class="pay-amount-box">
+              <span class="label" data-i18n="pay.amountLabel">應付金額</span>
+              <span class="pay-amount" data-i18n="offer.bundle.price">HK$68</span>
+            </div>
+          </div>
         </div>
 
         <ul class="pay-details">
@@ -77,8 +147,11 @@
         <p data-i18n="pay.remarkLead">付款時請在轉數快備註或隨後電郵中留下：</p>
         <ol class="step-list">
           <li data-i18n="pay.remark1">你的電郵地址（用作接收檔案）</li>
-          <li data-i18n="pay.remark2">簡單註明「Stayledger 租務記錄套件」</li>
+          <li class="pay-remark" data-for="kit" data-i18n="pay.remark2.kit">簡單註明「Stayledger 租務記錄套件」</li>
+          <li class="pay-remark" data-for="s1" data-i18n="pay.remark2.s1">簡單註明「S1 點交清單」</li>
+          <li class="pay-remark" data-for="bundle" data-i18n="pay.remark2.bundle">簡單註明「兩件套」</li>
         </ol>
+        <p class="pay-remark-hint" data-i18n="pay.remarkHint">請在轉數快備註註明購買哪一件，以便核對。例子：「S1 點交清單」或「兩件套」。購買租務記錄套件則註明「Stayledger 租務記錄套件」。</p>
         <p class="buy-caution" data-i18n="pay.caution">請只使用本頁顯示的收款資料。請勿把完整帳戶或識別碼寫進租務記錄檔案內。</p>
         <p class="pay-after" data-i18n="pay.after">核對已收到付款後，會把 Excel 及 PDF 檔案傳送到你留下的電郵地址。請同時檢查垃圾郵件資料夾。</p>
       </article>
@@ -87,7 +160,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="brand-name-plain" data-i18n="footer.product">Stayledger　租務記錄套件</p>
+      <p class="brand-name-plain" data-i18n="footer.product">Stayledger　租務記錄</p>
       <p data-i18n="footer.disclaimer">只供記錄用途，並非法律意見。</p>
       <div class="footer-contact">
         <h2 data-i18n="footer.contact">聯絡我們</h2>

@@ -37,6 +37,46 @@
     });
   }
 
+  var PRODUCTS = { kit: true, s1: true, bundle: true };
+
+  function currentProduct() {
+    try {
+      var id = new URLSearchParams(window.location.search).get("product");
+      if (id && PRODUCTS[id]) return id;
+    } catch (e) {}
+    return "kit";
+  }
+
+  function syncProduct() {
+    var id = currentProduct();
+    document.documentElement.dataset.product = id;
+    document.querySelectorAll('input[name="product"]').forEach(function (input) {
+      input.checked = input.value === id;
+    });
+    var title = t("pay.meta.title." + id);
+    if (title && title.indexOf("pay.meta.title.") !== 0) document.title = title;
+    var desc = document.querySelector('meta[name="description"]');
+    var description = t("pay.meta.description." + id);
+    if (desc && description && description.indexOf("pay.meta.description.") !== 0) {
+      desc.setAttribute("content", description);
+    }
+  }
+
+  function bindProductChoice() {
+    document.querySelectorAll('input[name="product"]').forEach(function (input) {
+      input.addEventListener("change", function () {
+        if (!input.checked || !PRODUCTS[input.value]) return;
+        try {
+          var url = new URL(window.location.href);
+          if (input.value === "kit") url.searchParams.delete("product");
+          else url.searchParams.set("product", input.value);
+          window.history.replaceState({}, "", url);
+        } catch (e) {}
+        syncProduct();
+      });
+    });
+  }
+
   function bindCopyButtons() {
     document.querySelectorAll("[data-copy]").forEach(function (btn) {
       var timer = null;
@@ -58,5 +98,17 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", bindCopyButtons);
+  function start() {
+    syncProduct();
+    bindCopyButtons();
+    bindProductChoice();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+
+  document.addEventListener("stayledger:lang", syncProduct);
 })();

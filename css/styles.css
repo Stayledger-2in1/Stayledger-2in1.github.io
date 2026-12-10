@@ -1414,3 +1414,353 @@ body.page-pay {
 @media print {
   .back-link, .copy-btn { display: none !important; }
 }
+
+/* -------------------------------------------------------------------------- */
+/* Second product (S1), three offers, payment choice                          */
+/* -------------------------------------------------------------------------- */
+
+.hero-choose {
+  margin: 0 0 1.2rem;
+  max-width: 36rem;
+}
+
+.hero-choose a {
+  font-weight: 700;
+}
+
+.s1-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.35rem;
+}
+
+.s1-preview {
+  margin: 0;
+  background: var(--bg-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  order: -1;
+}
+
+.s1-preview button {
+  appearance: none;
+  border: 0;
+  background: var(--bg);
+  padding: 0;
+  width: 100%;
+  cursor: zoom-in;
+  display: block;
+}
+
+.s1-preview img {
+  width: 100%;
+  aspect-ratio: 1100 / 1552;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.s1-preview figcaption {
+  padding: 0.75rem 0.95rem 0.9rem;
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+}
+
+.s1-items {
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.s1-items li {
+  background: var(--bg-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 0.95rem 0.95rem;
+  border-top: 3px solid var(--accent);
+}
+
+.s1-items h3 {
+  font-size: 1.02rem;
+  margin-bottom: 0.28rem;
+}
+
+.s1-items p {
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.s1-copy h3 {
+  font-size: 1.2rem;
+  margin: 1.35rem 0 0.45rem;
+}
+
+.s1-copy h3:first-child { margin-top: 0; }
+
+.diff-panel {
+  margin-top: 0.4rem;
+  background: var(--bg-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.05rem 1.2rem;
+}
+
+.diff-panel h3 { margin-top: 0; }
+
+.diff-list {
+  margin: 0.35rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.diff-list li { margin: 0.4rem 0; }
+
+.s1-aside {
+  margin-top: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.s1-disclaimer { margin-top: 1rem; }
+
+.s1-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+
+.offer-lead { margin-bottom: 1.15rem; }
+
+.offer-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.offer-card {
+  background: var(--bg-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.15rem 1.3rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.offer-card h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+.offer-price {
+  font-size: 2.15rem;
+  font-weight: 750;
+  color: var(--accent);
+  line-height: 1.1;
+  margin: 0.15rem 0 0;
+}
+
+.offer-words {
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.offer-card p { color: var(--ink-soft); }
+
+.offer-flag {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  margin: 0 0 0.15rem;
+}
+
+.offer-card-bundle { border-color: var(--accent); }
+
+.offer-card .btn { margin-top: auto; }
+
+.faq-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.faq-item {
+  background: var(--bg-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.1rem 1.2rem;
+}
+
+.faq-item h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+}
+
+.faq-item p {
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.after-label {
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0.9rem 0 0.35rem;
+}
+
+.pay-choose {
+  border: 0;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  min-width: 0;
+}
+
+.pay-choose legend {
+  font-weight: 700;
+  padding: 0;
+  margin: 0 0 0.5rem;
+}
+
+.pay-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.pay-option {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.8rem;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.pay-option input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--accent);
+  flex: 0 0 auto;
+}
+
+.pay-option-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.pay-option-name {
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.pay-option-flag {
+  color: var(--ink-muted);
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+
+.pay-option-price {
+  font-weight: 750;
+  color: var(--accent);
+  font-size: 1.12rem;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.pay-option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--bg-tint);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.pay-summary { display: none; }
+
+html:not([data-product]) .pay-summary[data-for="kit"],
+html[data-product="kit"] .pay-summary[data-for="kit"],
+html[data-product="s1"] .pay-summary[data-for="s1"],
+html[data-product="bundle"] .pay-summary[data-for="bundle"] {
+  display: block;
+}
+
+.pay-selected {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  margin: 0 0 0.75rem;
+}
+
+.pay-selected .label {
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.pay-selected strong {
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.pay-remark { display: none; }
+
+html:not([data-product]) .pay-remark[data-for="kit"],
+html[data-product="kit"] .pay-remark[data-for="kit"],
+html[data-product="s1"] .pay-remark[data-for="s1"],
+html[data-product="bundle"] .pay-remark[data-for="bundle"] {
+  display: list-item;
+}
+
+.pay-remark-hint {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 900px) {
+  .desktop-nav { gap: 0.15rem 0.85rem; }
+
+  .s1-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.82fr);
+    gap: 2.25rem;
+    align-items: start;
+  }
+
+  .s1-preview {
+    order: 0;
+    position: sticky;
+    top: calc(var(--header-h) + 1rem);
+  }
+
+  .s1-items { grid-template-columns: 1fr 1fr; }
+
+  .s1-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .offer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.1rem;
+    align-items: stretch;
+  }
+
+  .offer-price { font-size: 2.35rem; }
+
+  .offer-card .btn { align-self: flex-start; }
+
+  .faq-list { grid-template-columns: 1fr 1fr; }
+}

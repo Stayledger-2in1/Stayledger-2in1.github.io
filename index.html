@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="專為香港租客及小業主而設的記錄工具。一個 Excel 檔，另附一份可列印的 PDF。售價 HK$48。">
+  <meta name="description" content="香港租客及小業主的記錄工具。租務記錄套件 HK$48；入住／退租點交清單＋相片記錄表 HK$32；兩件套 HK$68（分開買 HK$80）。Excel 及可列印 PDF，轉數快付款，電郵交收。">
   <meta name="theme-color" content="#F6F3EC">
   <meta name="color-scheme" content="light only">
-  <title>Stayledger 租務記錄套件</title>
+  <title>Stayledger 租務記錄套件及點交清單</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -27,13 +27,14 @@
         </span>
         <span class="brand-text">
           <span class="brand-name">Stayledger</span>
-          <span class="brand-product" data-i18n="brand.product">租務記錄套件</span>
+          <span class="brand-product" data-i18n="brand.product">租務記錄</span>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="Stayledger">
         <a href="#intro" data-i18n="nav.intro">簡介</a>
         <a href="#kit" data-i18n="nav.kit">套件內容</a>
+        <a href="#s1" data-i18n="nav.s1">點交清單</a>
         <a href="#price" data-i18n="nav.price">售價</a>
         <a href="#buy" data-i18n="nav.buy">如何購買</a>
         <a href="#legal" data-i18n="nav.legal">聲明</a>
@@ -66,6 +67,9 @@
             <div class="hero-price" data-i18n="price.amount">HK$48</div>
             <div class="hero-price-note" data-i18n="hero.priceNote">數碼檔案，以電郵交收</div>
           </div>
+          <p class="hero-choose">
+            <a href="#price" data-i18n="hero.choose">亦可選點交清單 HK$32，或兩件套 HK$68（分開買 HK$80，慳 HK$12）</a>
+          </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="pay.html" data-keep-lang="pay.html" data-i18n="hero.cta">前往付款</a>
             <a class="btn btn-secondary" href="#kit" data-i18n="hero.ctaSecondary">查看套件內容</a>
@@ -103,8 +107,8 @@
 
     <section class="section" id="files">
       <div class="wrap">
-        <h2 data-i18n="files.title">付款後會收到什麼</h2>
-        <p class="lede files-lead" data-i18n="files.lead">付款後會以電郵傳送兩個檔案（繁體中文，香港用詞）：</p>
+        <h2 data-i18n="files.title">租務記錄套件：付款後會收到什麼</h2>
+        <p class="lede files-lead" data-i18n="files.lead">購買租務記錄套件（HK$48）後，會以電郵傳送兩個檔案（繁體中文，香港用詞）：</p>
         <div class="file-cards">
           <article class="file-card">
             <span class="file-kind">Excel</span>
@@ -265,17 +269,120 @@
       </div>
     </section>
 
+    <section class="section" id="s1">
+      <div class="wrap">
+        <p class="section-kicker" data-i18n="s1.kicker">第二件產品</p>
+        <h2 data-i18n="s1.title">入住／退租點交清單＋相片記錄表</h2>
+        <p class="lede" data-i18n="s1.lead">在入住及退租點交當日，逐項記下單位狀況、鎖匙及配件數量和錶讀數，並為每張相片編好號。退租時可以與入住時的記錄並排對照。</p>
+        <p data-i18n="s1.lead2">點交當日往往很趕。相片拍了很多，之後卻不容易對回每一個位置。這份清單把狀況、相片編號、鎖匙及配件和按金差異留在同一套表格裡。</p>
+
+        <div class="s1-layout">
+          <div class="s1-copy">
+            <p data-i18n="s1.format">Excel 工作簿（可在 Microsoft Excel 或 Google 試算表開啟，沒有巨集）及可列印 A4 PDF。售價 HK$32。</p>
+            <p data-i18n="s1.audience">適合準備入住或即將退租、想留下相片和狀況記錄的租客，以及想與租客一起點交的小業主。</p>
+
+            <h3 data-i18n="s1.containsTitle">包含什麼</h3>
+            <ul class="s1-items">
+              <li>
+                <h3 data-i18n="s1.item1.title">使用說明</h3>
+                <p data-i18n="s1.item1.body">說明怎樣使用、相片編號規則（例如 MI-LV-01、MO-KT-01）、房間代碼，以及重要聲明。</p>
+              </li>
+              <li>
+                <h3 data-i18n="s1.item2.title">入住點交清單</h3>
+                <p data-i18n="s1.item2.body">按錶讀數、玄關、客廳、睡房、廚房、浴室等分組，逐項記下狀況。每項可寫相片編號，並由租客與業主或代理各自確認。</p>
+              </li>
+              <li>
+                <h3 data-i18n="s1.item3.title">退租點交清單</h3>
+                <p data-i18n="s1.item3.body">同一批項目並排顯示入住與退租狀況。狀況不同會自動標示「有變化」，並包括清潔、釘孔、清空、垃圾等退租檢查。</p>
+              </li>
+              <li>
+                <h3 data-i18n="s1.item4.title">鎖匙及配件點交</h3>
+                <p data-i18n="s1.item4.body">比較入住時收到的數量和退租時交還的數量，自動計算欠交。</p>
+              </li>
+              <li>
+                <h3 data-i18n="s1.item5.title">相片記錄表</h3>
+                <p data-i18n="s1.item5.body">逐張登記編號、階段（入住或退租）、日期、房間、位置、方向、對應的入住相片和檔名。</p>
+              </li>
+              <li>
+                <h3 data-i18n="s1.item6.title">按金對照摘要</h3>
+                <p data-i18n="s1.item6.body">逐項列出差異和相片編號，以及對方提出的扣款，並自動計算合計和餘額。只供私人對照，不判斷扣款是否合理。</p>
+              </li>
+            </ul>
+
+            <div class="diff-panel">
+              <h3 data-i18n="s1.diffTitle">同 HK$48 租務記錄套件有什麼分別</h3>
+              <p data-i18n="s1.diffLead">租務記錄套件已經包括搬入狀況清單和搬出狀況清單，可以逐項檢查，並在備註寫上相片編號。S1 不是把這兩張清單拆出來再賣，而是加上套件沒有獨立做的幾項：</p>
+              <ul class="diff-list">
+                <li data-i18n="s1.diff1">獨立相片記錄表。套件只在清單備註欄寫相片編號，沒有逐張索引。</li>
+                <li data-i18n="s1.diff2">相片編號方法：階段－房間－流水號，例如 MI-LV-01、MO-KT-01。</li>
+                <li data-i18n="s1.diff3">鎖匙及配件點交：入住收到數量對照退租交還數量，自動計算欠交。套件只在清單裡寫數量。</li>
+                <li data-i18n="s1.diff4">退租清單在入住與退租狀況不同時，自動標示「有變化」。</li>
+                <li data-i18n="s1.diff5">按金對照摘要：逐項列出差異、相片編號和對方提出的扣款，並自動計算合計和餘額（只供參考）。</li>
+              </ul>
+              <p class="s1-aside" data-i18n="s1.notIncluded">看樓比較表、按金及租金逐月記錄、維修紀錄、小業主收租記錄和短訊範本屬於 HK$48 套件，不包含在 S1。S1 亦不是法律意見、租約或官方表格，不保證按金可以退回，相片要由你自己拍攝。</p>
+            </div>
+
+            <p class="s1-aside" data-i18n="s1.delivery">以轉數快（FPS）付款。核對收款後，以電郵傳送 Excel 及 PDF。</p>
+            <p class="intro-closing s1-disclaimer" data-i18n="s1.disclaimer">只供私人記錄，並非法律意見，亦不能取代官方表格或租約。</p>
+            <div class="s1-actions">
+              <a class="btn btn-primary" href="pay.html?product=s1" data-keep-lang="pay.html?product=s1" data-i18n="s1.cta">以 HK$32 購買</a>
+              <a class="btn btn-secondary" href="pay.html?product=bundle" data-keep-lang="pay.html?product=bundle" data-i18n="s1.ctaBundle">兩件套 HK$68</a>
+            </div>
+          </div>
+
+          <figure class="s1-preview">
+            <button type="button" data-lightbox="images/06-s1-move-in.jpg" data-lightbox-caption="s1.previewCaption" data-i18n-alt="alt.s1" data-i18n-aria="s1.previewCaption" aria-label="樣本預覽 · 入住點交清單。圖中資料均為虛構樣本，並非完整產品。">
+              <img src="images/06-s1-move-in.jpg" alt="入住點交清單的樣本預覽，可見頁首列、狀況欄和相片編號。圖中姓名、地址及讀數均為虛構樣本。" data-i18n-alt="alt.s1">
+            </button>
+            <figcaption data-i18n="s1.previewCaption">樣本預覽 · 入住點交清單。圖中資料均為虛構樣本，並非完整產品。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-sage" id="faq">
+      <div class="wrap">
+        <h2 data-i18n="faq.title">常見問題</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 data-i18n="faq.q1">我已經買了 HK$48 租務記錄套件，裡面有搬入／搬出清單，還要買這件嗎？</h3>
+            <p data-i18n="faq.a1">套件裡面已有搬入及搬出狀況清單。S1 專門做點交和相片記錄：多了獨立相片記錄表、相片編號方法、鎖匙及配件數量點交（自動計算欠交）、退租時自動標示「有變化」，以及按金對照摘要。如果只需要基本狀況清單，套件已經夠用。</p>
+          </article>
+          <article class="faq-item">
+            <h3 data-i18n="faq.q2">可以用來追討按金嗎？</h3>
+            <p data-i18n="faq.a2">不可以當作法律文件使用，亦不能用來追討按金。這份清單只供私人記錄，並非法律意見，也不判斷扣款是否合理。有關按金問題，請查閱香港政府官方資料，有需要時諮詢合資格的法律專業人士。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section band-tint" id="price">
       <div class="wrap">
-        <div class="price-panel">
-          <div>
-            <h2 data-i18n="price.title">售價</h2>
-            <div class="price-amount" data-i18n="price.amount">HK$48</div>
-            <div class="price-words" data-i18n="price.words">港幣四十八元整</div>
-          </div>
-          <div class="price-copy">
-            <p data-i18n="price.body">價格包括上述 Excel 及 PDF 兩個檔案，以電郵傳送。本套件為數碼檔案，不設郵寄紙本。</p>
-          </div>
+        <h2 data-i18n="price.title">售價</h2>
+        <p class="lede offer-lead" data-i18n="price.lead">請選擇一件，或兩件一齊買。付款頁會顯示所選產品和應付金額。</p>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <h3 data-i18n="offer.kit.name">Stayledger 租務記錄套件</h3>
+            <p class="offer-price" data-i18n="offer.kit.price">HK$48</p>
+            <p class="offer-words" data-i18n="offer.kit.words">港幣四十八元整</p>
+            <p data-i18n="offer.kit.body">睇樓、搬入搬出、按金及租金、維修紀錄、短訊範本。一個 Excel 檔，另附可列印 PDF。</p>
+            <a class="btn btn-primary" href="pay.html" data-keep-lang="pay.html" data-i18n="offer.cta">前往付款</a>
+          </article>
+          <article class="offer-card">
+            <h3 data-i18n="offer.s1.name">入住／退租點交清單＋相片記錄表</h3>
+            <p class="offer-price" data-i18n="offer.s1.price">HK$32</p>
+            <p class="offer-words" data-i18n="offer.s1.words">港幣三十二元整</p>
+            <p data-i18n="offer.s1.body">入住及退租點交、相片記錄、鎖匙及配件、按金對照摘要。Excel（可在 Google 試算表開啟）及可列印 A4 PDF。</p>
+            <a class="btn btn-primary" href="pay.html?product=s1" data-keep-lang="pay.html?product=s1" data-i18n="offer.cta">前往付款</a>
+          </article>
+          <article class="offer-card offer-card-bundle">
+            <p class="offer-flag" data-i18n="offer.bundle.flag">分開買 HK$80，慳 HK$12</p>
+            <h3 data-i18n="offer.bundle.name">兩件套</h3>
+            <p class="offer-price" data-i18n="offer.bundle.price">HK$68</p>
+            <p class="offer-words" data-i18n="offer.bundle.words">港幣六十八元整</p>
+            <p data-i18n="offer.bundle.body">租務記錄套件，連同入住／退租點交清單＋相片記錄表。兩組檔案一併以電郵傳送。</p>
+            <a class="btn btn-primary" href="pay.html?product=bundle" data-keep-lang="pay.html?product=bundle" data-i18n="offer.cta">前往付款</a>
+          </article>
         </div>
       </div>
     </section>
@@ -284,22 +391,27 @@
       <div class="wrap buy-grid">
         <article class="buy-card">
           <h2 data-i18n="buy.title">如何購買</h2>
-          <p data-i18n="buy.lead">售價為 HK$48，請以轉數快（FPS）付款。按「前往付款」後，頁面會顯示收款資料。</p>
+          <p data-i18n="buy.lead">請先選擇產品，再以轉數快（FPS）付款。付款頁會顯示所選產品、應付金額和收款資料。</p>
           <ol class="step-list">
-            <li data-i18n="buy.step1">按「前往付款」，查看收款資料。</li>
-            <li data-i18n="buy.step2">以轉數快支付 HK$48。付款時請在備註或隨後電郵留下你的電郵地址，並簡單註明「Stayledger 租務記錄套件」。</li>
-            <li data-i18n="buy.step3">核對付款後，會以電郵傳送 Excel 及 PDF 兩個檔案。</li>
+            <li data-i18n="buy.step1">選擇租務記錄套件（HK$48）、點交清單（HK$32）或兩件套（HK$68），然後前往付款。</li>
+            <li data-i18n="buy.step2">以轉數快支付頁面所示金額。請在備註或隨後電郵留下你的電郵地址，並註明所買產品，例如「Stayledger 租務記錄套件」、「S1 點交清單」或「兩件套」。</li>
+            <li data-i18n="buy.step3">核對付款後，會以電郵傳送所選產品的 Excel 及 PDF。</li>
           </ol>
-          <a class="btn btn-primary" href="pay.html" data-keep-lang="pay.html" data-i18n="buy.cta">前往付款</a>
+          <a class="btn btn-primary" href="#price" data-i18n="buy.cta">選擇產品</a>
         </article>
 
         <article class="after-card">
           <h2 data-i18n="after.title">付款後會怎樣</h2>
-          <p data-i18n="after.lead">核對已收到 HK$48 後，會把以下兩個檔案以電郵傳送到你提供的地址：</p>
+          <p data-i18n="after.lead">核對已收到款項後，會把所選產品的檔案以電郵傳送到你提供的地址：</p>
+          <p class="after-label" data-i18n="after.kitLabel">租務記錄套件（HK$48）</p>
           <ul class="file-names">
             <li data-i18n="after.file1">Stayledger-租務記錄套件.xlsx</li>
             <li data-i18n="after.file2">Stayledger-租務記錄套件.pdf</li>
           </ul>
+          <p class="after-label" data-i18n="after.s1Label">點交清單（HK$32）</p>
+          <p data-i18n="after.s1Body">入住／退租點交清單＋相片記錄表的 Excel 工作簿，以及可列印 A4 PDF。</p>
+          <p class="after-label" data-i18n="after.bundleLabel">兩件套（HK$68）</p>
+          <p data-i18n="after.bundleBody">上面兩組檔案一併傳送。</p>
           <p data-i18n="after.check">請在付款後檢查電郵（包括垃圾郵件資料夾）。若電郵地址寫錯，請再聯絡我們以便重發。</p>
           <p data-i18n="after.privacy">傳送檔案時，不會一併索取或要求你提供身份證明文件號碼、銀行帳戶或完整轉數快資料。</p>
         </article>
@@ -310,7 +422,7 @@
       <div class="wrap prose">
         <h2 data-i18n="refund.title">檔案打不開怎麼辦</h2>
         <p data-i18n="refund.p1">如果在合理時間內，Excel 或 PDF 無法在常用軟件（例如 Microsoft Excel、Google 試算表，或常見的 PDF 閱讀器）開啟，請把情況回覆到原電郵，我們會先協助排解（例如改發檔案或改用其他傳送方式）。</p>
-        <p data-i18n="refund.p2">若確認檔案本身損壞或無法開啟，而問題不是出於你的裝置或軟件，可獲退還已付的 HK$48。因為這是數碼檔案，下載並成功開啟後，不設因為「用完才覺得不需要」而退款。</p>
+        <p data-i18n="refund.p2">若確認檔案本身損壞或無法開啟，而問題不是出於你的裝置或軟件，可獲退還已付金額。因為這是數碼檔案，下載並成功開啟後，不設因為「用完才覺得不需要」而退款。</p>
       </div>
     </section>
 
@@ -318,9 +430,9 @@
       <div class="wrap">
         <div class="legal-box">
           <h2 data-i18n="legal.title">重要聲明</h2>
-          <p data-i18n="legal.p1">本套件由 Stayledger 提供，只是記錄工具，並非法律意見，亦不構成任何法律服務、代理或保證。</p>
-          <p data-i18n="legal.p2">本套件不能取代任何官方表格或法定文件，亦不可當作已加蓋印花的租約或其他正式文書使用。</p>
-          <p data-i18n="legal.p3">請勿在本套件中納入、複製或重製香港政府表格（例如 CR109 或其他官方表格）。如需使用官方表格，請向有關部門索取或從政府官方網站下載最新版本。</p>
+          <p data-i18n="legal.p1">本頁的記錄工具由 Stayledger 提供，只供私人記錄，並非法律意見，亦不構成任何法律服務、代理或保證。</p>
+          <p data-i18n="legal.p2">這些記錄工具不能取代任何官方表格或法定文件，亦不可當作已加蓋印花的租約或其他正式文書使用。</p>
+          <p data-i18n="legal.p3">請勿在這些記錄工具中納入、複製或重製香港政府表格（例如 CR109 或其他官方表格）。如需使用官方表格，請向有關部門索取或從政府官方網站下載最新版本。</p>
           <p data-i18n="legal.p4">有關印花稅、租務權益、終止租約、維修責任及其他法律規定，請自行查閱香港政府官方資料（例如稅務局及相關部門網站），並在有需要時諮詢合資格的法律專業人士。</p>
         </div>
       </div>
@@ -329,7 +441,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="brand-name-plain" data-i18n="footer.product">Stayledger　租務記錄套件</p>
+      <p class="brand-name-plain" data-i18n="footer.product">Stayledger　租務記錄</p>
       <p data-i18n="footer.disclaimer">只供記錄用途，並非法律意見。</p>
       <div class="footer-contact">
         <h2 data-i18n="footer.contact">聯絡我們</h2>
@@ -347,10 +459,10 @@
 
   <div class="mobile-cta">
     <div class="cta-copy">
-      <span class="cta-price" data-i18n="price.amount">HK$48</span>
-      <span class="cta-note" data-i18n="cta.note">數碼檔案，電郵交收</span>
+      <span class="cta-price" data-i18n="cta.priceRange">由 HK$32 起</span>
+      <span class="cta-note" data-i18n="cta.note">三款可選，電郵交收</span>
     </div>
-    <a class="btn btn-primary" href="pay.html" data-keep-lang="pay.html" data-i18n="cta.button">前往付款</a>
+    <a class="btn btn-primary" href="#price" data-i18n="cta.button">選擇產品</a>
   </div>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" data-i18n-aria="lightbox.close">
