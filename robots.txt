@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://stayledger-2in1.github.io/sitemap.xml
